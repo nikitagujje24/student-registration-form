@@ -3,50 +3,30 @@
 }
 
 body {
+    font-family: Arial, sans-serif;
+    background: #eaf0ff;
     margin: 0;
     padding: 30px 15px;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #dceeff, #f4eaff);
 }
 
 .container {
-    max-width: 650px;
+    max-width: 500px;
     margin: auto;
-    padding: 30px;
     background: white;
-    border-radius: 15px;
-    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
 }
 
-.header {
+h1 {
     text-align: center;
-    background: #174b85;
-    color: white;
-    padding: 20px;
-    border-radius: 10px;
-    margin-bottom: 25px;
-}
-
-.header h1 {
-    margin: 0 0 10px;
-}
-
-.header p {
-    margin: 0;
-}
-
-h3 {
-    color: #174b85;
-    margin-top: 25px;
-    border-bottom: 2px solid #e5eaf0;
-    padding-bottom: 10px;
+    color: #2455a4;
 }
 
 label {
     display: block;
-    margin-top: 16px;
+    margin-top: 15px;
     font-weight: bold;
-    color: #333;
 }
 
 input, select, textarea {
@@ -54,89 +34,31 @@ input, select, textarea {
     padding: 12px;
     margin-top: 7px;
     border: 1px solid #ccc;
-    border-radius: 7px;
-    font-size: 15px;
+    border-radius: 6px;
 }
 
 textarea {
-    height: 90px;
-    resize: vertical;
-}
-
-input:focus, select:focus, textarea:focus {
-    outline: none;
-    border-color: #1763b1;
+    min-height: 80px;
 }
 
 button {
     width: 100%;
-    padding: 15px;
-    margin-top: 25px;
-    background: #1763b1;
+    padding: 13px;
+    margin-top: 22px;
+    background: #2455a4;
     color: white;
     border: none;
-    border-radius: 7px;
-    font-size: 17px;
-    font-weight: bold;
+    border-radius: 6px;
     cursor: pointer;
+    font-size: 16px;
 }
 
 button:hover {
-    background: #103e75;
+    background: #163c7d;
 }
 
-.result {
-    max-width: 650px;
-    margin: 30px auto;
-    padding: 30px;
-    background: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 20px #0002;
-}
-
-.result h1 {
-    color: #174b85;
+#message {
     text-align: center;
-}
-
-.success {
     color: green;
-    text-align: center;
-}
-
-.details {
-    padding: 13px;
-    border-bottom: 1px solid #ddd;
-    overflow-wrap: anywhere;
-}
-
-.details strong {
-    display: inline-block;
-    width: 145px;
-}
-
-@media(max-width: 500px) {
-    .container, .result {
-        padding: 18px;
-    }
-
-    .details strong {
-        width: auto;
-        display: block;
-        margin-bottom: 5px;
-    }
-}
-
-@media print {
-    body {
-        background: white;
-    }
-
-    .result {
-        box-shadow: none;
-    }
-
-    .print-btn {
-        display: none;
-    }
+    font-weight: bold;
 }
