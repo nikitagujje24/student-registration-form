@@ -1,17 +1,27 @@
-$(document).ready(function () {
+document.getElementById("registrationForm")
+.addEventListener("submit", function(event) {
+    event.preventDefault();
 
-    $("#registrationForm").on("submit", function (event) {
+    const student = {
+        name: document.getElementById("name").value,
+        email: document.getElementById("email").value,
+        phone: document.getElementById("phone").value,
+        dob: document.getElementById("dob").value,
+        gender: document.getElementById("gender").value,
+        course: document.getElementById("course").value,
+        address: document.getElementById("address").value
+    };
 
-        let phone = $("input[name='phone']").val();
+    let students = JSON.parse(
+        localStorage.getItem("students") || "[]"
+    );
 
-        if (!/^[0-9]{10}$/.test(phone)) {
-            event.preventDefault();
-            alert("Enter a valid 10-digit phone number.");
-            return;
-        }
+    students.push(student);
 
-        alert("Submitting your application!");
+    localStorage.setItem("students", JSON.stringify(students));
 
-    });
+    document.getElementById("message").textContent =
+        "Registration successful!";
 
+    this.reset();
 });
